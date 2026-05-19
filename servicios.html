@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Mobiliario para Eventos CDMX | Antika</title>
+  <meta name="description" content="Explora el catálogo de Antika: sillones, mesas, salas lounge, periqueras, bancas y barras para renta en CDMX. Montaje incluido desde $6,000 MXN. Tel: 55 1536 5099." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Antika" />
+  <link rel="canonical" href="https://antika.com.mx/servicios.html" />
+  <meta property="og:title" content="Catálogo de Mobiliario para Eventos CDMX | Antika" />
+  <meta property="og:description" content="Sillones, mesas, salas lounge, periqueras, bancas y barras para renta en CDMX. Montaje incluido desde $6,000 MXN." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://antika.com.mx/servicios.html" />
+  <meta property="og:image" content="https://antika.com.mx/assets/hero-poster.jpg" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Antika" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Catálogo de Mobiliario para Eventos CDMX | Antika" />
+  <meta name="twitter:description" content="Sillones, mesas, salas lounge, periqueras, bancas y barras para renta en CDMX. Montaje incluido desde $6,000 MXN." />
+  <meta name="twitter:image" content="https://antika.com.mx/assets/hero-poster.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://antika.com.mx/"},
+      {"@type": "ListItem", "position": 2, "name": "Catálogo", "item": "https://antika.com.mx/servicios.html"}
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --color-dark: #0a0a0a;
+      --color-dark-2: #1a1a1a;
+      --color-primary: #c9a96e;
+      --color-primary-light: #e8d5b0;
+      --color-light: #f8f4f0;
+      --color-text: #2d2d2d;
+      --color-text-muted: #7a7a7a;
+      --color-white: #ffffff;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Outfit', system-ui, sans-serif;
+      --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --radius: 2px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--color-text); background: var(--color-white); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    /* HEADER */
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 80px; background: rgba(10,10,10,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(201,169,110,0.2); transition: var(--transition); }
+    .header-logo img { height: 40px; width: auto; object-fit: contain; }
+    .nav { display: flex; align-items: center; gap: 36px; }
+    .nav a { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.75); transition: var(--transition); }
+    .nav a:hover, .nav a.active { color: var(--color-primary); }
+    .header-cta { display: flex; align-items: center; gap: 16px; }
+    .header-phone { font-size: 13px; color: var(--color-primary); font-weight: 500; }
+    .btn-header { padding: 10px 24px; background: var(--color-primary); color: var(--color-dark); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; border-radius: var(--radius); transition: var(--transition); }
+    .btn-header:hover { background: var(--color-primary-light); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { width: 24px; height: 1.5px; background: var(--color-white); display: block; }
+    .mobile-menu { display: none; position: fixed; top: 80px; left: 0; right: 0; bottom: 0; background: var(--color-dark); z-index: 999; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 28px; font-family: var(--font-display); color: var(--color-white); font-weight: 300; }
+    .mobile-menu a:hover { color: var(--color-primary); }
+    .mobile-phone { color: var(--color-primary); font-size: 18px; font-weight: 500; }
+
+    /* PAGE HERO */
+    .page-hero { padding: 160px 40px 80px; background: var(--color-dark); text-align: center; }
+    .page-hero .eyebrow { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--color-primary); font-weight: 500; margin-bottom: 16px; display: block; }
+    .page-hero h1 { font-family: var(--font-display); font-size: clamp(44px, 7vw, 80px); font-weight: 300; color: var(--color-white); line-height: 1.05; }
+    .page-hero h1 em { font-style: italic; color: var(--color-primary); }
+    .page-hero p { font-size: 16px; color: rgba(255,255,255,0.55); margin-top: 20px; max-width: 520px; margin-left: auto; margin-right: auto; }
+
+    /* FILTER TABS */
+    .filter-bar { padding: 40px 40px 0; background: var(--color-dark); }
+    .filter-tabs { display: flex; gap: 0; border-bottom: 1px solid rgba(255,255,255,0.1); max-width: 1200px; margin: 0 auto; overflow-x: auto; }
+    .filter-tab { padding: 12px 28px; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.45); cursor: pointer; border-bottom: 2px solid transparent; transition: var(--transition); white-space: nowrap; }
+    .filter-tab:hover { color: rgba(255,255,255,0.8); }
+    .filter-tab.active { color: var(--color-primary); border-bottom-color: var(--color-primary); }
+
+    /* CATALOG */
+    .catalog { padding: 64px 40px 100px; }
+    .catalog .container { max-width: 1200px; margin: 0 auto; }
+    .catalog-section { margin-bottom: 80px; }
+    .catalog-section-header { margin-bottom: 40px; padding-bottom: 20px; border-bottom: 1px solid rgba(0,0,0,0.08); display: flex; justify-content: space-between; align-items: center; }
+    .catalog-section-header h2 { font-family: var(--font-display); font-size: 36px; font-weight: 400; color: var(--color-dark); }
+    .catalog-section-header span { font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-text-muted); }
+    .catalog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+    .catalog-item { }
+    .catalog-item-img { aspect-ratio: 3/4; overflow: hidden; background: var(--color-light); margin-bottom: 16px; }
+    .catalog-item-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s ease; }
+    .catalog-item:hover .catalog-item-img img { transform: scale(1.04); }
+    .catalog-item h4 { font-size: 15px; font-weight: 500; color: var(--color-dark); margin-bottom: 4px; }
+    .catalog-item p { font-size: 12px; color: var(--color-text-muted); }
+
+    /* SERVICIOS ADICIONALES */
+    .adicionales { background: var(--color-light); padding: 80px 40px; }
+    .adicionales .container { max-width: 1200px; margin: 0 auto; }
+    .adicionales-header { margin-bottom: 48px; }
+    .section-eyebrow { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--color-primary); font-weight: 500; margin-bottom: 16px; display: block; }
+    .section-title { font-family: var(--font-display); font-size: clamp(36px, 5vw, 48px); font-weight: 300; color: var(--color-dark); line-height: 1.1; }
+    .section-title em { font-style: italic; color: var(--color-primary); }
+    .adicionales-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
+    .adicional-card { background: var(--color-white); padding: 40px 32px; border-radius: var(--radius); box-shadow: var(--shadow); }
+    .adicional-icon { width: 48px; height: 48px; margin-bottom: 24px; color: var(--color-primary); }
+    .adicional-card h3 { font-family: var(--font-display); font-size: 24px; font-weight: 500; color: var(--color-dark); margin-bottom: 12px; }
+    .adicional-card p { font-size: 14px; color: var(--color-text-muted); line-height: 1.7; }
+
+    /* CTA */
+    .cta-strip { background: var(--color-dark); padding: 64px 40px; text-align: center; }
+    .cta-strip h2 { font-family: var(--font-display); font-size: clamp(32px, 5vw, 52px); font-weight: 300; color: var(--color-white); margin-bottom: 32px; }
+    .cta-strip h2 em { font-style: italic; color: var(--color-primary); }
+    .btn-primary { display: inline-block; padding: 16px 40px; background: var(--color-primary); color: var(--color-dark); font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; border-radius: var(--radius); transition: var(--transition); }
+    .btn-primary:hover { background: var(--color-primary-light); transform: translateY(-2px); }
+
+    /* FOOTER */
+    .footer { background: #050505; padding: 64px 40px 32px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 64px; margin-bottom: 48px; }
+    .footer-brand img { height: 36px; margin-bottom: 20px; }
+    .footer-brand p { font-size: 13px; color: rgba(255,255,255,0.4); line-height: 1.8; max-width: 280px; }
+    .footer-col h4 { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 20px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { font-size: 13px; color: rgba(255,255,255,0.5); transition: var(--transition); }
+    .footer-col ul li a:hover { color: var(--color-white); }
+    .footer-contact-item a { font-size: 13px; color: rgba(255,255,255,0.5); transition: var(--transition); display: block; margin-bottom: 10px; }
+    .footer-contact-item a:hover { color: var(--color-primary); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-bottom p { font-size: 12px; color: rgba(255,255,255,0.25); }
+    .footer-social a { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); transition: var(--transition); }
+    .footer-social a:hover { color: var(--color-primary); }
+
+    @media (max-width: 1024px) { .catalog-grid { grid-template-columns: repeat(3, 1fr); } .adicionales-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 768px) {
+      .header { padding: 0 24px; }
+      .nav { display: none; }
+      .hamburger { display: flex; }
+      .btn-header { display: none; }
+      .page-hero { padding: 140px 24px 64px; }
+      .filter-bar { padding: 32px 24px 0; }
+      .catalog { padding: 48px 24px 80px; }
+      .catalog-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+      .adicionales { padding: 64px 24px; }
+      .adicionales-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header-logo">
+      <img src="assets/logo.webp" alt="Antika" />
+    </a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html" class="active">Catálogo</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:5515365099" class="header-phone">55 1536 5099</a>
+      <a href="contacto.html" class="btn-header">Cotizar evento</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Inicio</a>
+    <a href="servicios.html" onclick="toggleMenu()">Catálogo</a>
+    <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+    <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+    <a href="tel:5515365099" class="mobile-phone">55 1536 5099</a>
+  </div>
+
+  <div class="page-hero">
+    <span class="eyebrow">Catálogo completo</span>
+    <h1>Mobiliario que<br><em>define tu evento</em></h1>
+    <p>Explora nuestra selección de piezas premium disponibles para renta en CDMX. Desde $6,000 MXN con montaje y desmontaje incluido.</p>
+  </div>
+
+  <div class="filter-bar">
+    <div class="filter-tabs">
+      <div class="filter-tab active">Todo</div>
+      <div class="filter-tab">Salas</div>
+      <div class="filter-tab">Sillones</div>
+      <div class="filter-tab">Mesas</div>
+      <div class="filter-tab">Taburetes</div>
+      <div class="filter-tab">Bancas</div>
+      <div class="filter-tab">Barras</div>
+    </div>
+  </div>
+
+  <section class="catalog">
+    <div class="container">
+
+      <!-- SILLONES -->
+      <div class="catalog-section">
+        <div class="catalog-section-header">
+          <h2>Sillones & Asientos</h2>
+          <span>6 modelos disponibles</span>
+        </div>
+        <div class="catalog-grid">
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/1.jpg" alt="Sillón Individual Capitoneado - Antika" loading="lazy" /></div>
+            <h4>Individual Capitoneado</h4>
+            <p>Clásico y elegante</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/2.jpg" alt="Sillón Gris - Antika" loading="lazy" /></div>
+            <h4>Sillón Gris</h4>
+            <p>Moderno y versátil</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/3.jpg" alt="Sillón Negro - Antika" loading="lazy" /></div>
+            <h4>Sillón Negro</h4>
+            <p>Elegancia atemporal</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/4.jpg" alt="Loveseat Verde - Antika" loading="lazy" /></div>
+            <h4>Loveseat Verde</h4>
+            <p>Toque de color y estilo</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/5.jpg" alt="Chesterfield - Antika" loading="lazy" /></div>
+            <h4>Chesterfield</h4>
+            <p>Sofisticación británica</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/6.jpg" alt="Sillón Blanco - Antika" loading="lazy" /></div>
+            <h4>Sillón Blanco</h4>
+            <p>Limpio y luminoso</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- MESAS -->
+      <div class="catalog-section">
+        <div class="catalog-section-header">
+          <h2>Mesas de Centro</h2>
+          <span>4 modelos disponibles</span>
+        </div>
+        <div class="catalog-grid">
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/7.jpg" alt="Mesa Madera Natural - Antika" loading="lazy" /></div>
+            <h4>Madera Natural</h4>
+            <p>Calidez orgánica</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/8.jpg" alt="Mesa Negra - Antika" loading="lazy" /></div>
+            <h4>Mesa Negra</h4>
+            <p>Sobriedad contemporánea</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/9.jpg" alt="Mesa Blanca - Antika" loading="lazy" /></div>
+            <h4>Mesa Blanca</h4>
+            <p>Minimalismo elegante</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/10.jpg" alt="Mesa Ruedas Grandes - Antika" loading="lazy" /></div>
+            <h4>Mesa Ruedas Grandes</h4>
+            <p>Industrial y funcional</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- TABURETES -->
+      <div class="catalog-section">
+        <div class="catalog-section-header">
+          <h2>Taburetes & Periqueras</h2>
+          <span>6 modelos disponibles</span>
+        </div>
+        <div class="catalog-grid">
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/11.jpg" alt="Taburete Corto Negro - Antika" loading="lazy" /></div>
+            <h4>Corto Negro</h4>
+            <p>Bar y coctelería</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/12.jpg" alt="Taburete Corto Gris - Antika" loading="lazy" /></div>
+            <h4>Corto Gris</h4>
+            <p>Neutro y versátil</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/13.jpg" alt="Taburete Corto Café - Antika" loading="lazy" /></div>
+            <h4>Corto Café</h4>
+            <p>Tono cálido y natural</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/14.jpg" alt="Taburete Nogal con Gris - Antika" loading="lazy" /></div>
+            <h4>Corto Nogal con Gris</h4>
+            <p>Combinación sofisticada</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/15.jpg" alt="Periquera Larga Negra - Antika" loading="lazy" /></div>
+            <h4>Largo Negro</h4>
+            <p>Altura barra estándar</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/16.jpg" alt="Periquera Larga Gris - Antika" loading="lazy" /></div>
+            <h4>Largo Gris</h4>
+            <p>Elegante y cómodo</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BANCAS -->
+      <div class="catalog-section">
+        <div class="catalog-section-header">
+          <h2>Bancas</h2>
+          <span>3 modelos disponibles</span>
+        </div>
+        <div class="catalog-grid">
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/17.jpg" alt="Banca Herrería - Antika" loading="lazy" /></div>
+            <h4>Banca Herrería</h4>
+            <p>Carácter industrial</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/18.jpg" alt="Banca Capitoneada Negra - Antika" loading="lazy" /></div>
+            <h4>Capitoneada Negra</h4>
+            <p>Lujo y confort</p>
+          </div>
+          <div class="catalog-item">
+            <div class="catalog-item-img"><img src="https://antika.com.mx/wp-content/uploads/2025/10/19.jpg" alt="Banca Blanca - Antika" loading="lazy" /></div>
+            <h4>Banca Blanca</h4>
+            <p>Limpia y luminosa</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICIOS ADICIONALES -->
+  <section class="adicionales">
+    <div class="container">
+      <div class="adicionales-header">
+        <span class="section-eyebrow">Servicios adicionales</span>
+        <h2 class="section-title">Todo lo que necesitas<br><em>en un solo lugar</em></h2>
+      </div>
+      <div class="adicionales-grid">
+        <div class="adicional-card">
+          <svg class="adicional-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2V9M9 21H5a2 2 0 01-2-2V9m0 0h18"/></svg>
+          <h3>Cristalería & Vajilla</h3>
+          <p>Copas, vasos, platos y todo el servicio de mesa para complementar perfectamente tu mobiliario de lujo.</p>
+        </div>
+        <div class="adicional-card">
+          <svg class="adicional-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <h3>Flores & Decoración</h3>
+          <p>Arreglos florales y elementos de decoración que complementan y realzan la estética de tu evento.</p>
+        </div>
+        <div class="adicional-card">
+          <svg class="adicional-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><M d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          <h3>Coordinación de Evento</h3>
+          <p>Si necesitas apoyo en la coordinación de tu evento, podemos valorarlo y ofrecer una propuesta personalizada con costo adicional.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h2>¿Listo para crear<br><em>algo extraordinario?</em></h2>
+    <a href="contacto.html" class="btn-primary">Solicitar presupuesto</a>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.webp" alt="Antika" />
+          <p>Renta de mobiliario premium para eventos en CDMX. Diseño exclusivo, montaje impecable y atención personalizada.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Catálogo</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <div class="footer-contact-item"><a href="tel:5515365099">55 1536 5099</a></div>
+          <div class="footer-contact-item"><a href="https://instagram.com/antikaeventos/" target="_blank" rel="noopener noreferrer">@antikaeventos</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Antika. Todos los derechos reservados.</p>
+        <div class="footer-social"><a href="https://instagram.com/antikaeventos/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+  </script>
+</body>
+</html>

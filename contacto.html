@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cotiza tu Evento en CDMX — Mobiliario Premium | Antika</title>
+  <meta name="description" content="Cotiza tu evento con Antika CDMX. Llama al 55 1536 5099 o escríbenos a andres@antika.com.mx. Presupuesto de mobiliario premium con montaje incluido. Respuesta rápida." />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="Antika" />
+  <link rel="canonical" href="https://antika.com.mx/contacto.html" />
+  <meta property="og:title" content="Cotiza tu Evento en CDMX | Antika — Mobiliario Premium" />
+  <meta property="og:description" content="Cotiza tu evento con Antika CDMX. Presupuesto de mobiliario premium con montaje incluido. Respuesta rápida garantizada." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://antika.com.mx/contacto.html" />
+  <meta property="og:image" content="https://antika.com.mx/assets/hero-poster.jpg" />
+  <meta property="og:locale" content="es_MX" />
+  <meta property="og:site_name" content="Antika" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Cotiza tu Evento en CDMX | Antika — Mobiliario Premium" />
+  <meta name="twitter:description" content="Cotiza tu evento con Antika CDMX. Presupuesto de mobiliario premium con montaje incluido. Respuesta rápida garantizada." />
+  <meta name="twitter:image" content="https://antika.com.mx/assets/hero-poster.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Inicio", "item": "https://antika.com.mx/"},
+      {"@type": "ListItem", "position": 2, "name": "Contacto", "item": "https://antika.com.mx/contacto.html"}
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --color-dark: #0a0a0a;
+      --color-primary: #c9a96e;
+      --color-primary-light: #e8d5b0;
+      --color-light: #f8f4f0;
+      --color-text: #2d2d2d;
+      --color-text-muted: #7a7a7a;
+      --color-white: #ffffff;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body: 'Outfit', system-ui, sans-serif;
+      --transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+      --radius: 2px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--font-body); color: var(--color-text); background: var(--color-white); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 0 40px; display: flex; align-items: center; justify-content: space-between; height: 80px; background: rgba(10,10,10,0.95); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(201,169,110,0.2); }
+    .header-logo img { height: 40px; object-fit: contain; }
+    .nav { display: flex; gap: 36px; }
+    .nav a { font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.75); transition: var(--transition); }
+    .nav a:hover, .nav a.active { color: var(--color-primary); }
+    .header-cta { display: flex; align-items: center; gap: 16px; }
+    .header-phone { font-size: 13px; color: var(--color-primary); font-weight: 500; }
+    .btn-header { padding: 10px 24px; background: var(--color-primary); color: var(--color-dark); font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; border-radius: var(--radius); transition: var(--transition); }
+    .btn-header:hover { background: var(--color-primary-light); }
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; }
+    .hamburger span { width: 24px; height: 1.5px; background: var(--color-white); display: block; }
+    .mobile-menu { display: none; position: fixed; top: 80px; left: 0; right: 0; bottom: 0; background: var(--color-dark); z-index: 999; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a { font-size: 28px; font-family: var(--font-display); color: var(--color-white); font-weight: 300; }
+    .mobile-menu a:hover { color: var(--color-primary); }
+    .mobile-phone { color: var(--color-primary); font-size: 18px; font-weight: 500; }
+
+    /* CONTACT LAYOUT */
+    .contact-page { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; }
+
+    /* LEFT SIDE */
+    .contact-left {
+      background: var(--color-dark); padding: 160px 64px 80px;
+      display: flex; flex-direction: column; justify-content: center;
+      background-image: url('assets/hero-poster.jpg'); background-size: cover; background-position: center;
+      position: relative;
+    }
+    .contact-left::before { content: ''; position: absolute; inset: 0; background: rgba(10,10,10,0.88); }
+    .contact-left-inner { position: relative; z-index: 1; }
+    .contact-eyebrow { font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--color-primary); font-weight: 500; margin-bottom: 20px; display: block; }
+    .contact-left h1 { font-family: var(--font-display); font-size: clamp(40px, 4vw, 64px); font-weight: 300; color: var(--color-white); line-height: 1.05; margin-bottom: 24px; }
+    .contact-left h1 em { font-style: italic; color: var(--color-primary); }
+    .contact-left p { font-size: 15px; color: rgba(255,255,255,0.55); line-height: 1.8; max-width: 380px; margin-bottom: 56px; }
+    .contact-info { display: flex; flex-direction: column; gap: 28px; }
+    .contact-info-item { display: flex; align-items: flex-start; gap: 16px; }
+    .contact-info-icon { width: 20px; height: 20px; color: var(--color-primary); flex-shrink: 0; margin-top: 2px; }
+    .contact-info-item h4 { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-bottom: 4px; }
+    .contact-info-item a, .contact-info-item span { font-size: 16px; color: var(--color-white); font-weight: 400; transition: var(--transition); }
+    .contact-info-item a:hover { color: var(--color-primary); }
+    .contact-social { margin-top: 48px; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); }
+    .contact-social p { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.3); margin-bottom: 16px; }
+    .contact-social a { font-size: 14px; color: rgba(255,255,255,0.6); transition: var(--transition); }
+    .contact-social a:hover { color: var(--color-primary); }
+
+    /* RIGHT SIDE - FORM */
+    .contact-right { background: var(--color-white); padding: 160px 64px 80px; display: flex; align-items: center; }
+    .form-wrapper { width: 100%; max-width: 480px; }
+    .form-header { margin-bottom: 48px; }
+    .form-header h2 { font-family: var(--font-display); font-size: 36px; font-weight: 400; color: var(--color-dark); margin-bottom: 8px; }
+    .form-header p { font-size: 14px; color: var(--color-text-muted); }
+    .form-group { margin-bottom: 24px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    label { display: block; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-muted); margin-bottom: 8px; font-weight: 500; }
+    input, select, textarea {
+      width: 100%; padding: 14px 0; border: none; border-bottom: 1px solid #e0e0e0;
+      font-family: var(--font-body); font-size: 15px; color: var(--color-dark);
+      background: transparent; outline: none; transition: var(--transition);
+    }
+    input:focus, select:focus, textarea:focus { border-bottom-color: var(--color-primary); }
+    input::placeholder, textarea::placeholder { color: #c0c0c0; }
+    select { appearance: none; cursor: pointer; }
+    textarea { resize: vertical; min-height: 100px; line-height: 1.6; }
+    .form-promo { background: var(--color-light); padding: 16px 20px; border-left: 3px solid var(--color-primary); margin-bottom: 32px; }
+    .form-promo p { font-size: 13px; color: var(--color-text-muted); }
+    .form-promo strong { color: var(--color-primary); }
+    .btn-submit {
+      width: 100%; padding: 18px; background: var(--color-dark); color: var(--color-white);
+      font-family: var(--font-body); font-size: 13px; font-weight: 600; letter-spacing: 0.15em;
+      text-transform: uppercase; border: none; cursor: pointer; border-radius: var(--radius);
+      transition: var(--transition);
+    }
+    .btn-submit:hover { background: var(--color-primary); color: var(--color-dark); }
+    .form-note { font-size: 12px; color: var(--color-text-muted); text-align: center; margin-top: 16px; }
+
+    /* PROMO BANNER */
+    .promo-contact { background: var(--color-primary); padding: 40px; text-align: center; }
+    .promo-contact p { font-size: 15px; font-weight: 500; color: var(--color-dark); }
+    .promo-contact strong { font-size: 20px; }
+
+    /* FOOTER */
+    .footer { background: #050505; padding: 64px 40px 32px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 64px; margin-bottom: 48px; }
+    .footer-brand img { height: 36px; margin-bottom: 20px; }
+    .footer-brand p { font-size: 13px; color: rgba(255,255,255,0.4); line-height: 1.8; max-width: 280px; }
+    .footer-col h4 { font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--color-primary); margin-bottom: 20px; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 10px; }
+    .footer-col ul li a { font-size: 13px; color: rgba(255,255,255,0.5); transition: var(--transition); }
+    .footer-col ul li a:hover { color: var(--color-white); }
+    .footer-contact-item a { font-size: 13px; color: rgba(255,255,255,0.5); display: block; margin-bottom: 10px; transition: var(--transition); }
+    .footer-contact-item a:hover { color: var(--color-primary); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.07); padding-top: 28px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+    .footer-bottom p { font-size: 12px; color: rgba(255,255,255,0.25); }
+    .footer-social a { font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: rgba(255,255,255,0.35); transition: var(--transition); }
+    .footer-social a:hover { color: var(--color-primary); }
+
+    @media (max-width: 768px) {
+      .header { padding: 0 24px; }
+      .nav { display: none; }
+      .hamburger { display: flex; }
+      .btn-header { display: none; }
+      .contact-page { grid-template-columns: 1fr; }
+      .contact-left { padding: 140px 24px 64px; }
+      .contact-right { padding: 64px 24px; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <a href="index.html" class="header-logo"><img src="assets/logo.webp" alt="Antika" /></a>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="servicios.html">Catálogo</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="contacto.html" class="active">Contacto</a>
+    </nav>
+    <div class="header-cta">
+      <a href="tel:5515365099" class="header-phone">55 1536 5099</a>
+    </div>
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" onclick="toggleMenu()">Inicio</a>
+    <a href="servicios.html" onclick="toggleMenu()">Catálogo</a>
+    <a href="nosotros.html" onclick="toggleMenu()">Nosotros</a>
+    <a href="contacto.html" onclick="toggleMenu()">Contacto</a>
+    <a href="tel:5515365099" class="mobile-phone">55 1536 5099</a>
+  </div>
+
+  <main class="contact-page">
+
+    <!-- LEFT -->
+    <div class="contact-left">
+      <div class="contact-left-inner">
+        <span class="contact-eyebrow">Hablemos</span>
+        <h1>Cuéntanos sobre<br><em>tu evento</em></h1>
+        <p>Respuesta rápida y cotización detallada. Estamos listos para hacer tu evento extraordinario desde el primer contacto.</p>
+
+        <div class="contact-info">
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.86 9.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012.77 1h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.64a16 16 0 006.72 6.72l1.01-1.01a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            <div>
+              <h4>Teléfono</h4>
+              <a href="tel:5515365099">55 1536 5099</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:andres@antika.com.mx">andres@antika.com.mx</a>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <div>
+              <h4>Zona de operación</h4>
+              <span>Ciudad de México (CDMX)</span>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <svg class="contact-info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <div>
+              <h4>Anticipo para confirmar</h4>
+              <span>50% del total del evento</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-social">
+          <p>Síguenos</p>
+          <a href="https://instagram.com/antikaeventos/" target="_blank" rel="noopener noreferrer">@antikaeventos en Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT - FORM -->
+    <div class="contact-right">
+      <div class="form-wrapper">
+        <div class="form-header">
+          <h2>Solicita tu cotización</h2>
+          <p>Te respondemos a la brevedad con un presupuesto personalizado.</p>
+        </div>
+
+        <div class="form-promo">
+          <p>¿Es tu primer evento con nosotros? <strong>Te regalamos $1,500 MXN.</strong> Muestra este mensaje al cotizar.</p>
+        </div>
+
+        <form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="55 XXXX XXXX" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="tipo">Tipo de evento</label>
+              <select id="tipo" name="tipo">
+                <option value="">Selecciona...</option>
+                <option>Boda</option>
+                <option>Corporativo</option>
+                <option>Cumpleaños</option>
+                <option>Lanzamiento</option>
+                <option>Cena / Cóctel</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="fecha">Fecha del evento</label>
+              <input type="date" id="fecha" name="fecha" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="mobiliario">Mobiliario de interés</label>
+            <select id="mobiliario" name="mobiliario">
+              <option value="">Selecciona...</option>
+              <option>Sala lounge completa</option>
+              <option>Sillones</option>
+              <option>Mesas de centro</option>
+              <option>Taburetes / Periqueras</option>
+              <option>Bancas</option>
+              <option>Barras</option>
+              <option>Múltiples categorías</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="mensaje">Cuéntanos más sobre tu evento</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Número de invitados, lugar del evento, necesidades especiales..." rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn-submit">Enviar solicitud</button>
+          <p class="form-note">O llámanos directamente: <a href="tel:5515365099" style="color: var(--color-primary);">55 1536 5099</a></p>
+        </form>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="max-width: 1200px; margin: 0 auto;">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/logo.webp" alt="Antika" />
+          <p>Renta de mobiliario premium para eventos en CDMX. Diseño exclusivo, montaje impecable y atención personalizada.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="servicios.html">Catálogo</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <div class="footer-contact-item"><a href="tel:5515365099">55 1536 5099</a></div>
+          <div class="footer-contact-item"><a href="https://instagram.com/antikaeventos/" target="_blank" rel="noopener noreferrer">@antikaeventos</a></div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Antika. Todos los derechos reservados.</p>
+        <div class="footer-social"><a href="https://instagram.com/antikaeventos/" target="_blank" rel="noopener noreferrer">Instagram</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() { document.getElementById('mobileMenu').classList.toggle('open'); }
+  </script>
+</body>
+</html>

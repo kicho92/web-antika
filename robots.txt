@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://antika.com.mx/sitemap.xml
